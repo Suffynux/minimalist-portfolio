@@ -233,5 +233,67 @@ export const systemGuides: Record<string,SystemGuideData> = {
         "note": "This is a car-enquiry workflow, including hotel pickup/location search. It does not confirm availability, take payment or reserve hotel rooms."
       }
     ]
+  },
+  "bangrila-motors-app": {
+    "title": "From a booking request to a confirmed price.",
+    "intro": "One Expo codebase for Android and iOS, backed by Supabase. Customers request a car, the team reviews it, and the app keeps the customer informed.",
+    "steps": [
+      {
+        "title": "Sign in and start",
+        "image": "/work/bangrila-app/store-book-your-ride.webp",
+        "description": "Customers continue with Google or with an email and password. Sign-up confirmation and password resets use a six-digit code typed into the app, so no email link has to open the app.",
+        "flow": ["Continue with Google or email", "Confirm with a six-digit code", "Land on My bookings"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      },
+      {
+        "title": "Choose a car",
+        "image": "/work/bangrila-app/store-choose-your-car.webp",
+        "description": "The fleet comes from the vehicles table, with photos, seats and features for each car. Customers who aren’t sure can pick “Help me choose” and let the team suggest one.",
+        "flow": ["Browse the active fleet", "Compare seats and features", "Select a car or ask for help"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      },
+      {
+        "title": "Plan the trip",
+        "image": "/work/bangrila-app/store-plan-your-trip.webp",
+        "description": "One-way or return, with a driver or self-drive, pickup and destination with place suggestions, dates in Pakistan time, a phone number and notes. Missing fields are highlighted before anything is sent.",
+        "flow": ["Set trip type and service", "Add route, dates and contact", "Request the booking"],
+        "note": "No payment is taken in the app. The team confirms the price when it approves."
+      },
+      {
+        "title": "Request sent",
+        "image": "/work/bangrila-app/store-request-confirmation.webp",
+        "description": "The booking is saved as pending. A database trigger emails every admin, and the admin dashboard updates live through Supabase Realtime.",
+        "flow": ["Booking saved as pending", "Admins notified by email", "Dashboard updates live"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      },
+      {
+        "title": "Track every booking",
+        "image": "/work/bangrila-app/store-track-your-bookings.webp",
+        "description": "My bookings groups pending, approved and rejected requests, with filters and live updates. Tapping a push notification opens that booking directly.",
+        "flow": ["See every request’s status", "Filter by pending, approved or rejected", "Open a booking from its notification"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      },
+      {
+        "title": "See the confirmed price",
+        "image": "/work/bangrila-app/store-view-your-quote.webp",
+        "description": "An admin approves with a price and a message, or declines. If the car isn’t free, the team can offer another one, and the customer accepts or declines the offer in the app. Each decision arrives as a push notification.",
+        "flow": ["Admin approves, offers another car or declines", "Customer gets a push notification", "Price and message appear on the booking"],
+        "note": "The alternative-car offer was added after these listing graphics were made, so it isn’t pictured."
+      },
+      {
+        "title": "Help in one tap",
+        "image": "/work/bangrila-app/store-get-support.webp",
+        "description": "Each booking keeps the full trip details and a WhatsApp shortcut to the team. The account screen covers support, the privacy policy and in-app account deletion, which the app stores require.",
+        "flow": ["Review the trip details", "Chat on WhatsApp", "Manage or delete the account"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      },
+      {
+        "title": "Light or dark",
+        "image": "/work/bangrila-app/store-dark-mode.webp",
+        "description": "The interface follows the phone’s appearance setting, with haptic feedback and motion that respond to the device.",
+        "flow": ["Follows the system theme", "Haptics on key actions", "Motion-aware car imagery"],
+        "note": "Google Play listing graphic built from the app’s own screens. Demo customer data."
+      }
+    ]
   }
 };

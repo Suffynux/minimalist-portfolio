@@ -9,6 +9,7 @@ import { type DetailedProject } from "@/lib/data";
 const categories = [
   { label: "All work", value: "All" },
   { label: "Full-stack", value: "MERN" },
+  { label: "Mobile apps", value: "Mobile" },
   { label: "AI & tools", value: "SaaS / AI" },
   { label: "Commerce", value: "Shopify" },
   { label: "Websites", value: "Corporate" },
@@ -125,7 +126,9 @@ export function ProjectFilters({ projects }: { projects: DetailedProject[] }) {
                   rel="noreferrer"
                   className="text-link"
                 >
-                  {project.status === "SOURCE"
+                  {project.category === "Mobile"
+                    ? "Companion website"
+                    : project.status === "SOURCE"
                     ? "Source"
                     : project.status === "PREVIEW"
                       ? "Preview"

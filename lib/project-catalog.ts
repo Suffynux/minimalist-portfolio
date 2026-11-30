@@ -120,6 +120,20 @@ export const publicProjects: DetailedProject[] = [
     "pdf": ""
 },
   {
+    no: "21",
+    name: "Bangrila Motors App",
+    category: "Mobile",
+    kind: "ANDROID & iOS BOOKING APP",
+    status: "PRE-RELEASE",
+    live: "https://www.bangrilamotors.com/",
+    img: "/work/bangrila-app/cover.webp",
+    stack: ["React Native", "Expo", "TypeScript", "Supabase"],
+    meta: "Book a car · Follow the approval · Get notified",
+    desc: "An Android and iOS app for Bangrila Motors customers: choose a car, plan a one-way or return trip and request a booking. The team approves it with a price, offers another car or declines it from an admin dashboard, and the customer gets a push notification.",
+    source: "",
+    pdf: "",
+  },
+  {
     no: "08",
     name: "Flowbox AI",
     category: "Corporate",
