@@ -13,7 +13,7 @@ const stories: Record<string, TourStep[]> = {
     {
       label: "Meet the system",
       title: "A whole operation. One workspace.",
-      text: "This is Gomila OMS. Orders, inventory, production and finance — *connected in one workspace*.",
+      text: "This is Gomila OMS. The system a whole footwear factory runs on — *raw material to delivered order to the books*.",
     },
     {
       label: "Behind the interface",

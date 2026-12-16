@@ -35,6 +35,7 @@ npm run start
 - `components/editorial-shell.tsx`: navigation, project index and footer.
 - `app/editorial.css` and `app/editorial-complete.css`: layout, motion and palette.
 - `lib/data.ts`, `lib/project-journey.ts` and `lib/project-showcase.ts`: project information and documented workflows.
+- `lib/project-depth.ts` and `components/project-depth.tsx`: optional scale, scope map and engineering sections for the largest case studies (Gomila OMS today). Figures describe the codebase; never add client business figures without written approval.
 - `public/work/`: approved project screenshots; `public/portraits/`: supplied ASCII portrait.
 
 The visible SVG stroke stays solid; a separate mask reveals its prefix. This avoids scaling artifacts caused by combining normalized dash lengths with non-scaling strokes. The case-study reading line uses one HTML element so it crosses section backgrounds without SVG clipping.
