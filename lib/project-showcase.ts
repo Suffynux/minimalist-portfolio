@@ -120,6 +120,16 @@ export const projectShowcases: Record<string, ProjectShowcase> = {
         "Production tracking with quality, verification, packing and refurbishment workspaces.",
       ),
       oms(
+        "Raw material store",
+        "/raw-material",
+        "Requisitions, purchase orders, receipts, inspection, issues to production, bills of materials, wastage and stock audits.",
+      ),
+      oms(
+        "Warehouse & transfers",
+        "/warehouse",
+        "Warehouse stock, branch transfers, replenishment requests and gate passes.",
+      ),
+      oms(
         "Shipments & riders",
         "/shipments",
         "Courier tracking, dispatch ageing, delivery events and rider workflows.",
@@ -137,7 +147,22 @@ export const projectShowcases: Record<string, ProjectShowcase> = {
       oms(
         "Finance & accounts",
         "/accounts/accounting/dashboard",
-        "Payment records, accounting dashboards and reconciliation reports.",
+        "Chart of accounts, vouchers, ledgers, trial balance, bank reconciliation, cheques and point-of-sale postings.",
+      ),
+      oms(
+        "Online sales",
+        "/online-sales",
+        "Work ownership, shifts and commission for the online sales team.",
+      ),
+      oms(
+        "Ads tracker",
+        "/ads",
+        "Ad requirements, filming plan, live campaigns and daily Meta spend in one board.",
+      ),
+      oms(
+        "Email marketing",
+        "/email-marketing",
+        "Campaigns to customer segments, sent and reported from inside the system.",
       ),
       oms(
         "Sales & team activity",

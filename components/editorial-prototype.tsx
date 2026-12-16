@@ -44,12 +44,12 @@ export function EditorialPrototype(){
   <div className="editorial-hero-title">
    <h1 id="editorial-title"><span>YOU HAVE</span><span data-hero-question-row>THE <em data-hero-question>WHAT IF.</em></span><span data-hero-build-row>I BUILD</span><span data-hero-next-row><em data-hero-next>WHAT’S NEXT.</em></span></h1>
   </div>
-  <div className="editorial-hero-bottom"><p>My name is Suffynux. I turn business ideas into websites, custom applications, and practical AI tools.</p><div className="hero-actions"><a className="hero-primary" href="#contact">LET’S BUILD YOURS <ArrowUpRight size={18}/></a><a className="hero-secondary" href="#work">EXPLORE MY WORK <ArrowDown size={15}/></a></div></div>
+  <div className="editorial-hero-bottom"><p>My name is Suffynux. I turn business ideas into websites, custom applications and practical AI tools, up to the system a whole factory runs on.</p><div className="hero-actions"><a className="hero-primary" href="#contact">LET’S BUILD YOURS <ArrowUpRight size={18}/></a><a className="hero-secondary" href="#work">EXPLORE MY WORK <ArrowDown size={15}/></a></div></div>
  </section></div>
 
  <Capabilities/>
  <article ref={oms} className="editorial-project oms-scene" id="work" aria-labelledby="oms-title" data-playing={sequence.playing} data-step={sequence.step}>
- <Thread active={sequence.step}/><div className="scene-heading"><p>01 / E-COMMERCE OPERATIONS</p><p>One order. Every handoff.<br/>Connected from the first message<br/>to what happens after delivery.</p></div>
+ <Thread active={sequence.step}/><div className="scene-heading"><p>01 / FACTORY OPERATIONS PLATFORM</p><p>The system a whole factory runs on.<br/>Raw material to delivered order<br/>to the books.</p></div>
  <h2 className="scene-name" id="oms-title"><Link href="/projects/gomila-oms">GOMILA<span>OMS</span></Link></h2>
  <div className={`scene-object oms-chat ${sequence.step===0?"is-active":""}`}><div className="object-label"><MessageSquare size={13}/><span>CUSTOMER / WEBSITE</span><span className="object-dot"/></div><p className="chat-question">“Can you make this<br/>in my size?”</p><div className="chat-response"><span>GOMILA TEAM</span><p>Let’s get the details right.</p></div><div className="object-footer"><span>ASSIGNED TO THE TEAM</span><Check size={13}/></div></div>
  <div className={`scene-object oms-order ${sequence.step===1?"is-active":""}`}><div className="order-header"><strong>G.</strong><span>ORDER RECORD<br/>ILLUSTRATED WORKFLOW</span></div><Shoe/><div className="order-spec"><span>ARTICLE<br/><b>Custom Oxford</b></span><span>SIZE<br/><b>42</b></span></div><div className="order-rule"/><div className="object-footer"><span>DETAILS VERIFIED</span><Check size={13}/></div></div>
